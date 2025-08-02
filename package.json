@@ -1,0 +1,34 @@
+{
+  "name": "course-management-api",
+  "version": "1.0.0",
+  "description": "A REST API for managing courses, students, and subscriptions.",
+  "main": "src/server.mjs",
+  "scripts": {
+    "start": "node src/server.mjs",
+    "dev": "nodemon src/server.mjs"
+  },
+  "keywords": [
+    "API",
+    "Express",
+    "Courses",
+    "Students",
+    "Subscriptions"
+  ],
+  "author": "Your Name",
+  "license": "Apache-2.0",
+  "dependencies": {
+    "express": "^4.17.1",
+    "sqlite3": "^5.0.2"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.7"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tooluxarala/nodejs-express-courses.git"
+  },
+  "bugs": {
+    "url": "https://github.com/tooluxarala/nodejs-express-courses/issues"
+  },
+  "homepage": "https://github.com/tooluxarala/nodejs-express-courses#readme"
+}
